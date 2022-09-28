@@ -4,6 +4,19 @@
 <br>
 Phase one: Startcode setup + CI pipeline + JPA + Facade + facade test (Tuesday-Friday): 
 
+* What were we unclear about during this sprint?
+  * Deploy frontend?
+    * Hvordan skal projektet se ud når vi har 3 frontends?
+    * Hvordan skal det lægges op ? Evt i forbindelse med CD/CI?
+    * Hvordan skal dokumentationen ligge på hjemmesiden? ( kun API documentation? )
+
+  * Hvad er formålet bag "additionalInfo" for "adresse"
+
+  * Skal userstories beskrive hele projektet eller kun API?
+
+  * Seperat for front- og backend?
+
+
 * Who was active during this sprint?
 
 * Who did what, during this sprint?
