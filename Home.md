@@ -13,10 +13,10 @@ ID | Name | Story | Estimate
 4 | Edit person | As a user, I can edit a person | Large
 5 | Add person | As a user, I can add a person | Large
 6 | Delete person | As a user, I can delete a person | Large
-4 | Edit hobby | As a user, I can edit a hobby | Large
-5 | Add hobby | As a user, I can add a hobby | Large
-6 | Delete hobby | As a user, I can delete a hobby | Large
-5 | Add Address | As a user, I can add a Address | Large
+7 | Edit hobby | As a user, I can edit a hobby | Large
+8 | Add hobby | As a user, I can add a hobby | Large
+9 | Delete hobby | As a user, I can delete a hobby | Large
+10 | Add Address | As a user, I can add a Address | Large
 
 
 
