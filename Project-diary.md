@@ -1,4 +1,4 @@
-**Group**: G Lyngby
+**Group**: G Lyngby\
 **Members**: Michael Xu, Muneeb Ashraf og Nicolai Andersen
 
 Phase one: Startcode setup + CI pipeline + JPA + Facade + facade test (Tuesday-Friday): 
