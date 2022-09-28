@@ -3,7 +3,7 @@
 Method | URL | Request Body (JSON) | Response (JSON) | Error (e)
 -- | -- | -- | -- | --
 GET | /api/users |   | [user, user, ...](1) |  
-GET | /api/users/{id}   Id: A user ID |   | user (1) | (e1)
+GET | /api/users/{id}  | Id: A user ID |   | user (1) | (e1)
 POST | /api/users | user(1) without id |   | (e2)
   |   |   |   |  
 
