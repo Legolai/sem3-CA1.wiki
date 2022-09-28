@@ -8,8 +8,8 @@ POST | /api/users | user(1) without id |   | (e2)
   |   |   |   |  
 
 ## **Request Body and Response Formats**
-(1) User format (don’t provide ID, for POST)\
-```json
+(1) User format (don’t provide ID, for POST)
+```
  {
     "age": Number,
     "name": String,
