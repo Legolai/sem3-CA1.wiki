@@ -1,41 +1,23 @@
-Api
 
 
-Documentation according to this document: https://docs.google.com/document/d/1WNMXvVPIfquLciOf5ub7KoRHiLPkCEY4XHY8tj6hOjA/edit
+Method | URL | Request Body (JSON) | Response (JSON) | Error (e)
+-- | -- | -- | -- | --
+GET | /api/users |   | [user, user, ...](1) |  
+GET | /api/users/{id}   Id: A user ID |   | user (1) | (e1)
+POST | /api/users | user(1) without id |   | (e2)
+  |   |   |   |  
 
+Request Body and Response Formats
+(1) User format (don’t provide ID, for POST)
+ {
+    "age": Number,
+    "name": String,
+    "gender": String [“male” | “Female”],
+    "email": String (email)
+  }
+Errors
+(e) All errors are reported using this format (with the HTTP-status code matching the number)
+{ status : statusCode, "msg": "Explains the problem" }
 
-<br><br>
-Create a document, using the info below as your template, and link to this document from the same sheet that holds the rest of your project links.
-
-Group Members: Michael, Muneeb, Nicolai
-
-<br>
-Phase one: Startcode setup + CI pipeline + JPA + Facade + facade test (Tuesday-Friday): 
-
-Who was active during this sprint?
-
-Who did what, during this sprint?
-
-What did your team accomplish during this sprint?
-
-<br><br>
-Phase two: REST API + Rest assured + error handling (Tuesday-Wednesday):
-
-Who was active during this sprint?
-
-Who did what, during this sprint?
-
-What did your team accomplish during this sprint?
-
-<br><br>
-Phase three: Javascript Frontend (Individual): (Thursday-Friday):
-
-Who was active during this sprint?
-
-Who did what, during this sprint?
-
-What did your team accomplish during this sprint?
-
-
-
-
+(e1) :{ status : 404, "msg": "No content found for this request" }
+(e2) :{ status : 400, "msg": "Field ‘xxx’ is required" } (for example, no name provided)
