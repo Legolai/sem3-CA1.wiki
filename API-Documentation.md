@@ -11,6 +11,7 @@ GET | /api/persons/city | cityInfo(2) | \[person, person, ...\]  | (e1)
 GET | /api/persons/hobby/{hobbyId} | HobbyId: A hobby id |  \[person, person, ...\] | (e1)
 GET | /api/persons/hobby/{hobbyId}/count | HobbyId: A hobby id | count of persons | (e1)
 GET | /api/cities | | \[cityInfo, cityInfo, ... \](2) | (e1)
+DELETE | /api/address/{id}| AddressID: An address id | ok (200) | (e1)
 
 ## **Request Body and Response Formats**
 
