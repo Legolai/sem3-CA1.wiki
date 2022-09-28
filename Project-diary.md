@@ -13,8 +13,7 @@ Phase one: Startcode setup + CI pipeline + JPA + Facade + facade test (Tuesday-F
   * Hvad er formålet bag "additionalInfo" for "adresse"
 
   * Skal userstories beskrive hele projektet eller kun API?
-
-  * Seperat for front- og backend?
+    * Seperat for front- og backend?
 
 
 * Who was active during this sprint?
