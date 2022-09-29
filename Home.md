@@ -19,5 +19,11 @@ ID | Name | Story | Estimate
 10 | Add Address | As a user, I can add an Address | Large
 
 
+## Estimation sizes
 
+Size | Time
+-- | --
+small | 1-2 Hours 
+medium | 4-10 Hours 
+large | 1-2 days
 
