@@ -16,7 +16,7 @@ ID | Name | Story | Estimate
 7 | Edit hobby | As a user, I can edit a hobby | Large
 8 | Add hobby | As a user, I can add a hobby | Large
 9 | Delete hobby | As a user, I can delete a hobby | Large
-10 | Add Address | As a user, I can add a Address | Large
+10 | Add Address | As a user, I can add an Address | Large
 
 
 
