@@ -17,7 +17,7 @@ String turnOffLights() {
     // code...
 } 
 
-int calc( int a, int b ) {
+int calc(int a, int b) {
     // code...
 } 
 
@@ -28,7 +28,7 @@ Indentation is 4 spaces, where tab is supreme!
 
 Example for if statement:
 ```
-if ( foo == bar ) {
+if (foo == bar) {
     // code...
 } else {
     // code...
