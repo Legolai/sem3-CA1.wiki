@@ -18,19 +18,20 @@ DELETE | /api/address/{id}| AddressId: An address id |  | (e1)
 (1) Person format (don’t provide ID, for POST)
 ```
 {
+  "email": String (email),
   "firstName": String,
-  "lastName": String
-  "email": String (email)
+  "lastName": String,
   "phone": [{
     "number": String,
     "description": String
   }, ...],
   "address": {
     "street": String,
-    "additionalInfo": String,
+    "floor": String,
+    "door": String,
     "cityInfo": {
-      "city": String,
-      "zipCode": number
+      "zipCode": String,
+      "city": String
     }
   }
 }
@@ -39,8 +40,8 @@ DELETE | /api/address/{id}| AddressId: An address id |  | (e1)
 (2) CityInfo format
 ```
  {
-    "cityName": String,
-    "zipcode": String
+    "zipCode": String,
+    "city": String
  }
 ```
 
