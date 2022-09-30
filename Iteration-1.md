@@ -1,7 +1,7 @@
 ## Plan for Iteration 1:
 
-* Ideally have userstory 1, 5, 8 and 10 finished (the add ones)
+* Finish up the ER model and have the 5 basic entities finished (CityInfo, Address, Phone, Person, Hobby)
 
-* Then secondarily do userstory 4, 6, 7 and 9 (edit and delete)
+* Finish the facades for the above 5 entities
 
-* And then maybe the rest
+* Finish documentation for the API (preparation work for next iteration)
