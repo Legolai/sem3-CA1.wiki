@@ -45,6 +45,19 @@ DELETE | /api/address/{id}| AddressId: An address id |  | (e1)
  }
 ```
 
+(3) Address format
+```
+ {
+    "street": String,
+    "floor": String,
+    "door": String,
+    "cityInfo": {
+      "zipCode": String,
+      "city": String
+    }
+ }
+```
+
 ## **Errors**
 (e) All errors are reported using this format (with the HTTP-status code matching the number)\
 { status : statusCode, "msg": "Explains the problem" }
