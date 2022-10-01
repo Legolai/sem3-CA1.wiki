@@ -8,10 +8,12 @@ POST | /api/person | person(1) without id | person  | (e2)
 PUT | /api/person/{id} | Id: A person ID | person  | (e2)
 GET | /api/person/phone/{phoneNumber} | PhoneNumber: A PhoneNumber | person | (e1)
 GET | /api/person/city | cityInfo(2) | \[person, person, ...\]  | (e1)
-GET | /api/person/hobby/{hobbyId} | HobbyId: A hobby id |  \[person, person, ...\] | (e1)
-GET | /api/person/hobby/{hobbyId}/count | HobbyId: A hobby id | count of persons | (e1)
+GET | /api/person/hobby/{hobbyId} | HobbyId: A hobby name |  \[person, person, ...\] | (e1)
+GET | /api/person/hobby/{hobbyId}/count | HobbyId: A hobby name | count of persons | (e1)
 GET | /api/city | | \[cityInfo, cityInfo, ... \](2) | (e1)
-DELETE | /api/address/{id}| AddressId: An address id |  | (e1)
+GET | /api/city/addresses | | \[cityInfo, cityInfo, ... \](3) | (e1)
+DELETE | /api/address/{id}| AddressId: An address id | address(4) | (e1)
+GET | /api/hobby/count | | \[ *name*: number, *name*: number, ...  \]  | (e1)
 
 ## **Request Body and Response Formats**
 
@@ -45,7 +47,23 @@ DELETE | /api/address/{id}| AddressId: An address id |  | (e1)
  }
 ```
 
-(3) Address format
+(3) CityInfo format
+```
+ {
+    "zipCode": String,
+    "city": String
+    "addresses: [
+      {
+       "street": String,
+       "floor": String,
+       "door": String,
+      }, ...
+    ]
+ }
+```
+
+
+(4) Address format
 ```
  {
     "street": String,
