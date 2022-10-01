@@ -13,7 +13,8 @@ GET | /api/person/hobby/{hobbyId}/count | HobbyId: A hobby name | count of perso
 GET | /api/city | | \[cityInfo, cityInfo, ... \](2) | (e1)
 GET | /api/city/addresses | | \[cityInfo, cityInfo, ... \](3) | (e1)
 DELETE | /api/address/{id}| AddressId: An address id | address(4) | (e1)
-GET | /api/hobby/count | | \[ *name*: number, *name*: number, ...  \]  | (e1)
+GET | /api/hobby/count | | \[*name*: number, *name*: number, ...  \]  | (e1)
+POST | /api/hobby | | Hobby(5)  | (e2)
 
 ## **Request Body and Response Formats**
 
@@ -47,7 +48,7 @@ GET | /api/hobby/count | | \[ *name*: number, *name*: number, ...  \]  | (e1)
  }
 ```
 
-(3) CityInfo format
+(3) CityInfo format with addresses
 ```
  {
     "zipCode": String,
@@ -74,6 +75,16 @@ GET | /api/hobby/count | | \[ *name*: number, *name*: number, ...  \]  | (e1)
       "city": String
     }
  }
+```
+
+(5) Hobby
+```
+{
+  name: String,
+  description: String,
+  category: String,
+  type: String
+}
 ```
 
 ## **Errors**
