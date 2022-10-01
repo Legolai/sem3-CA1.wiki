@@ -1,8 +1,5 @@
 Welcome to the sem3-CA1 wiki!
 
-**This is a school project**
-
-
 ## Boehm/Turner-model
 ![Boehm/Turner-model](https://github.com/Legolai/sem3-CA1/blob/dev/docs/boehm_turner_model.svg)
 
