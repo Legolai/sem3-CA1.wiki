@@ -13,11 +13,11 @@ DELETE | /api/person/{id} | Id: A person ID | Status 200 | | (e2)
 ### Endpoints for City, CityInfo and Address
 Method | URL | Request Body (JSON) | Response | Response (JSON) | Error (e)
 -- | -- | -- | -- | -- | --
-GET | /api/city | | List of all cities | \[cityInfo, cityInfo, ... \](2) | (e1)
-GET | /api/city/{zipCode}/addresses | zipcode: zipCode of a city | List of all addresses within a give zip code | \[address, address, ... \](4) | (e1)
-POST | /api/city | cityInfo | A newly created city | cityInfo(2) | 
-PUT | /api/city/{zipCode} | zipCode: zipCode of a city and cityInfo | A updated created city | cityInfo(2) | 
-DELETE | /api/city | cityInfo | Status 200 |  | 
+GET    | /api/city                     |             | List of all cities | \[cityInfo, cityInfo, ... \](2) | (e1)
+GET    | /api/city/{zipCode}/addresses |           | List of all addresses within a give zip code | \[address, address, ... \](4) | (e1)
+POST   | /api/city                     | cityInfo    | A newly created city | cityInfo(2) | 
+PUT    | /api/city/{zipCode}           | zipCode: zipCode of a city and cityInfo | A updated created city | cityInfo(2) | 
+DELETE | /api/city                     | cityInfo    | Status 200 |  | 
 DELETE | /api/address/{id}| AddressId: An address id | Status 200 |  | (e1)
 
 ### Endpoints for Hobby
