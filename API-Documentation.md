@@ -14,7 +14,7 @@ GET | /api/city | | \[cityInfo, cityInfo, ... \](2) | (e1)
 GET | /api/city/addresses | | \[cityInfo, cityInfo, ... \](3) | (e1)
 DELETE | /api/address/{id}| AddressId: An address id | address(4) | (e1)
 GET | /api/hobby/count | | \[*name*: number, *name*: number, ...  \]  | (e1)
-POST | /api/hobby | | Hobby(5)  | (e2)
+POST | /api/hobby | Hobby(5) | Hobby(5)  | (e2)
 
 ## **Request Body and Response Formats**
 
