@@ -11,8 +11,8 @@ PUT | /api/person/{id} | Id: A person ID | person  | (e2)
 
 ### Endpoints for City, CityInfo and Address
 Method | URL | Request Body (JSON) | Response | Response (JSON) | Error (e)
--- | -- | -- | -- | --
-GET | /api/city | | | \[cityInfo, cityInfo, ... \](2) | (e1)
+-- | -- | -- | -- | -- | --
+GET | /api/city | | \[cityInfo, cityInfo, ... \](2) | (e1)
 GET | /api/city/addresses | | \[cityInfo, cityInfo, ... \](3) | (e1)
 DELETE | /api/address/{id}| AddressId: An address id | address(4) | (e1)
 
