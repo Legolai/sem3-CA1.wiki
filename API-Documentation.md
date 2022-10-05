@@ -2,7 +2,7 @@
 ### Endpoints for Person
 Method | URL | Request Body (JSON) | Response | Response (JSON) | Error (e)
 -- | -- | -- | -- | -- | --
-POST | /api/person | person(1) without id | Newly created person with id | person(1)  | (e2)
+POST | /api/person | person(1) without ID | Newly created person with id | person(1)  | (e2)
 GET | /api/person |  | A list of all persons | \[person, person, ...\](1) |  
 GET | /api/person/{id} | id: a person ID | person with given id | person(1) | (e1)
 GET | /api/person/phone/{phoneNumber} | phoneNumber: A phoneNumber | person with given phoneNumber | person(1) | (e1)
