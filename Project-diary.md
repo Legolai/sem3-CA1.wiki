@@ -31,10 +31,10 @@ Phase two: REST API + Rest assured + error handling (Tuesday-Wednesday):
 * Who was active during this sprint?
   everyone
 
-* Who did what, during this sprint?
-  Nicolai: Kanban master (Overview and creation of tasks), a mix of DTOs, DTOFacades and writing test
-  Michael:
-  Muneeb:
+* Who did what, during this sprint?\
+  Nicolai: Kanban master (Overview and creation of tasks), a mix of DTOs, DTOFacades and writing test\
+  Michael: A mix of DTOs, DTOFacades, writing test, person- and hobbyResources\
+  Muneeb:  A mix of DTOs, DTOFacades, writing test, cityResource
 
 * What did your team accomplish during this sprint?
   We managed to get our endpoints work and deploy the api to the droplet
