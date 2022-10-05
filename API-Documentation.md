@@ -7,7 +7,7 @@ GET | /api/person |  | A list of all persons | \[person, person, ...\](1) |  
 GET | /api/person/{id} | id: a person ID | person with given id | person(1) | (e1)
 GET | /api/person/phone/{phoneNumber} | phoneNumber: A phoneNumber | person with given phoneNumber | person(1) | (e1)
 GET | /api/person/city/{zipCode}/ | zipcode: zipCode of a city | List of all persons city with given zipCode | \[person, person, ... \](1) | (e1)
-PUT | /api/person/{id} | Id: A person ID and a person(1) | Updated person | person(1) | (e2)
+PUT | /api/person/{id} | Id: A person ID and a person(1) without ID | Updated person | person(1) | (e2)
 DELETE | /api/person/{id} | Id: A person ID | Status 200 | | (e2)
 
 ### Endpoints for City, CityInfo and Address
