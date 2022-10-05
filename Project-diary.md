@@ -36,7 +36,7 @@ Phase two: REST API + Rest assured + error handling (Tuesday-Wednesday):
   Michael: A mix of DTOs, DTOFacades, writing test, person- and hobbyResources\
   Muneeb:  A mix of DTOs, DTOFacades, writing test, cityResource
 
-* What did your team accomplish during this sprint?
+* What did your team accomplish during this sprint?\
   We managed to get our endpoints work and deploy the api to the droplet
 
 <br><br>
